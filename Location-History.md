@@ -15,6 +15,6 @@ Field|Required|Type|Description
   * The domains which can relate to a location are limited to PERSON and CARE_SITE
   * domain_id specifies which table the entity_id refers to
  * A location, or place, never changes, only the way in which other entities relate to it. A single location can have multiple relationships to different entities
- * For PERSON relationships, the relationship_type allows multiple types of relationships, which currently include : 'residence', 'employer', 'education' 
+ * For PERSON relationships, the options for relationship_type include : 'residence', 'employer', 'education'
  * Relationship_type for CARE_SITE will be left NULL until use cases develop 
 
