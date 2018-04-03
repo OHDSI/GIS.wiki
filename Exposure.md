@@ -1,3 +1,6 @@
+
+TODO: Brief description of table purpose.
+
 Field|Required|Type|Description
 :------------------|:--------|:------------|:----------------------------------
 |exposure_id|Yes|integer|A system-generated unique identifier for each exposure event.|
@@ -17,3 +20,6 @@ Field|Required|Type|Description
 |link_scope_concept_id|No|integer| TODO  |
 |link_numeric_qualifier|No|float| TODO  |
 |link_source_value|No|varchar(50)| TODO  |
+
+### Conventions 
+  * TODO
