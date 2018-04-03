@@ -21,5 +21,24 @@ Field|Required|Type|Description
 |link_numeric_qualifier|No|float| TODO  |
 |link_source_value|No|varchar(50)| TODO  |
 
-### Conventions 
+# Conventions 
   * TODO
+## Link (TODO)
+  * Brief description: What it accomplishes, conjunction of operator, scope and numeric qualifier, etc
+### Examples
+Example|Operator|Scope|Numeric_Qualifier
+:----------------------------------|:----------|:-------------|:------
+|Average of nearest 3 measurements|Mean| nearest (x) |3|
+|Number of facilities within 5 miles|Count| within miles (x) |5|
+### Operator concepts
+Name|Description|
+:----------------------------------|:----------
+|Mean|Average|
+|...|...| 
+### Scope concepts
+Name|Description|
+:----------------------------------|:----------
+|Nearest (x) | The X closest locations to the individual's locaton|
+|...|...| 
+
+
