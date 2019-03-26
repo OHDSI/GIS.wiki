@@ -3,15 +3,18 @@
 - [Version 1.0](Version-1.0)
 
 ### Tables
-#### Subject
+Subject
 - [AREA](AREA)
 - [LOCATION](LOCATION)
-#### Relation
+
+Relation
 - [LOCATION_HISTORY](LOCATION_HISTORY)
 - [LOCATION_TO_AREA](LOCATION_TO_AREA)
 - [POLYGON_SOURCE](POLYGON_SOURCE)
-#### Attribute
+
+Attribute
 - [AREA_ATTRIBUTE](AREA_ATTRIBUTE)
 - [LOCATION_ATTRIBUTE](LOCATION_ATTRIBUTE)
-#### Metadata
+
+Metadata
 - [DATA_SOURCE](DATA_SOURCE)
