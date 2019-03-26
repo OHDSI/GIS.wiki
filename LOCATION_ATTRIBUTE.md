@@ -16,7 +16,7 @@ Field|Required|Type|Description
 |qualifier_source_value|No|varchar(50)| The source code for the qualifier as it appears in the source data |
 |attribute_source_concept_id|No|integer| A foreign key to a Concept in the Standard Vocabularies that refers to the code used in the source. |
 |attribute_source_value|No|varchar(50)| The Exposure name as it appears in the source data. |
-|data_source_id|No|integer| A foreign key to the data_source which the exposure is derived from. |
+|data_source_id|No|integer| A foreign key to the data_source which the attribute is derived from. |
 
 
 
