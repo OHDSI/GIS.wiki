@@ -30,7 +30,7 @@ With the intention of splitting up this large project into solvable pieces, Vers
 - [POLYGON_SOURCE](POLYGON_SOURCE)
 #### Attribute
 - [AREA_ATTRIBUTE](AREA_ATTRIBUTE)
-- LOCATION_ATTRIBUTE
+- [LOCATION_ATTRIBUTE](LOCATION_ATTRIBUTE)
 #### Metadata
 - [DATA_SOURCE](DATA_SOURCE)
 
