@@ -32,7 +32,7 @@ With the intention of splitting up this large project into solvable pieces, Vers
 - AREA_ATTRIBUTE
 - LOCATION_ATTRIBUTE
 #### Metadata
-- DATA_SOURCE
+- [DATA_SOURCE](DATA_SOURCE)
 
 
  
