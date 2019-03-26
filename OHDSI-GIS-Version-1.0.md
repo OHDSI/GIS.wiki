@@ -18,7 +18,6 @@ With the intention of splitting up this large project into solvable pieces, Vers
 - All other data, including references to shapefiles, stored in database 
 
 #### Schema 
-![](https://i.imgur.com/VV0rXtn.png)
 
 
 
