@@ -1,3 +1,5 @@
+The DATA SOURCE table records metadata about external data sets. 
+
 Field|Required|Type|Description
 :------------------|:--------|:------------|:----------------------------------
 |data_source_id|Yes|integer|A system-generated unique identifier for each data source.|
@@ -12,3 +14,4 @@ Field|Required|Type|Description
 |timeframe_value|No|float| A numeric qualifier used in conjunction with timeframe_concept_id to specify the length of time the data represents. |
 |subject_concept_id|Yes|integer| A foreign key to a Concept in the Standard Vocabularies that refers to the subject of the data, what each row represents. |
 |subject_source_value|No|varchar(50)|The source value associated with the content of the subject_concept_id |
+|last_updated_date|No|date|The date of the last edit of the data set |
