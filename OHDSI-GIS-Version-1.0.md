@@ -25,7 +25,7 @@ With the intention of splitting up this large project into solvable pieces, Vers
 - AREA
 - LOCATION
 #### Relation
-- [LOCATION_HISTORY](wiki/LOCATION_HISTORY)
+- [LOCATION_HISTORY](LOCATION_HISTORY)
 - LOCATION_TO_AREA
 - POLYGON_SOURCE
 #### Attribute
