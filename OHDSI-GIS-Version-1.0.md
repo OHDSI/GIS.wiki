@@ -27,7 +27,7 @@ With the intention of splitting up this large project into solvable pieces, Vers
 #### Relation
 - [LOCATION_HISTORY](LOCATION_HISTORY)
 - [LOCATION_TO_AREA](LOCATION_TO_AREA)
-- [POLYGON_SOURCE](POLYGON_SOURCE)
+- [POLYGON_FILE](POLYGON_FILE)
 #### Attribute
 - [AREA_ATTRIBUTE](AREA_ATTRIBUTE)
 - [LOCATION_ATTRIBUTE](LOCATION_ATTRIBUTE)
