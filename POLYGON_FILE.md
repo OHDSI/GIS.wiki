@@ -1,4 +1,4 @@
-The POLYGON SOURCE table persists the information to access locally stored polygons. 
+The POLYGON FILE table persists the information to access locally stored polygons. 
 
 Field|Required|Type|Description
 :------------------|:--------|:------------|:----------------------------------
