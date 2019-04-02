@@ -1,6 +1,8 @@
 ### Main
 - [Home](Home)
 - [OHDSI GIS Version 1.0](OHDSI-GIS-Version-1.0)
+- [Goals](Goals)
+- [Roadmap](Roadmap)
 
 ### Tables
 Subject
