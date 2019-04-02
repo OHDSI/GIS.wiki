@@ -2,7 +2,7 @@ The POLYGON SOURCE table persists the information to access locally stored polyg
 
 Field|Required|Type|Description
 :------------------|:--------|:------------|:----------------------------------
-|polygon_source_id|Yes|integer|A unique identifier for the table.|
+|polygon_file_id|Yes|integer|A unique identifier for the table.|
 |area_type_id|No|integer|Specifies the subject of the polygons. Counties, blocks, etc.|
 |area_type_name|No|integer| (needed?) To specify name when id not available|
 |alt_path|No|integer| Takes precedence over global shapefile repository path if populated.|
