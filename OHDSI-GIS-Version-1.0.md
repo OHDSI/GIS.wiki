@@ -17,7 +17,7 @@ With the intention of splitting up this large project into solvable pieces, Vers
 - Polygons stored locally as shapefiles
 - All other data, including references to shapefiles, stored in database 
 
-#### Schema
+#### Schema (OUTDATED)
 ![schema](https://i.imgur.com/4QklcYu.png)
 
 ## Tables
