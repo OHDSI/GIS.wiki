@@ -13,7 +13,10 @@ Field|Required|Type|Description
 |location_source_value|No|varchar(50)|The verbatim information that is used to uniquely identify the location as it appears in the source data. |
 |latitude|No|float|The geocoded latitude|
 |longitude|No|float|The geocoded longitude|
-|datum|No|varchar(50)|datum of the coordinate pair|
+|epsg|No|varchar(50)|coordinate reference system|
+|location_type_concept_id|No|int| Provenance. TODO: nail this down. |
+|location_source_value|No|varchar(100)| source identifier |
+|data_source_id|No|varchar(50)| source of data. FK to data_source|
 
 ### Differences
 - The only difference between this LOCATION table and the standard CDM table is the inclusion of a new column 'datum'. 
