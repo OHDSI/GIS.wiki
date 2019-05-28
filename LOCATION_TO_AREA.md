@@ -3,9 +3,11 @@ The LOCATION TO AREA maintains relationships between locations (points) and area
 Field|Required|Type|Description
 :------------------|:--------|:------------|:----------------------------------
 |location_id|Yes|integer|A foreign key to the location table.|
+|area_type_id|No|integer| Specifies the geography type. Tract vs. County etc. |
 |area_id|Yes|integer| A foreign key to the area table.|
+|relationship_id|No|integer| How relationship was determined. Point-in-polygon vs. ID match, etc.|
 
 
 ### Conventions
 
-  * Each distinct (location, area) pair should only exist once in the table. 
+  * TODO
