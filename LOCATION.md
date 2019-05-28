@@ -19,4 +19,4 @@ Field|Required|Type|Description
 |data_source_id|No|varchar(50)| source of data. FK to data_source|
 
 ### Differences
-- The only difference between this LOCATION table and the standard CDM table is the inclusion of a new column 'datum'. 
+- TODO
